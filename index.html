@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zade Crego | Cybersecurity and Finance</title>
+<meta name="description" content="Zade Crego is a cybersecurity and finance student at Marian University with hands-on experience in vulnerability assessment, security monitoring, and risk analysis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f2f7f3;--sheet:#fff;--ink:#12263a;--soft:#46586a;--rule:#bcd1c5;--green:#1b6549;--red:#b23a30}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 Archivo,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}
+a{color:var(--green);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+h1,h2,h3{font-stretch:115%;line-height:1.15;text-wrap:balance}
+.top{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:flex-end;padding:1.25rem 0}
+.top a{color:var(--ink);padding:.35rem 0}
+.hero{padding:2.5rem 0 3rem}
+h1{font-size:clamp(2.75rem,8vw,5rem);font-weight:700;letter-spacing:-.02em}
+.uvp{font-size:clamp(1.3rem,2.9vw,1.85rem);line-height:1.35;max-width:36ch;margin-top:1.1rem}
+.facts{color:var(--soft);margin-top:1.1rem;max-width:60ch}
+/* The ledger: each technical finding is balanced by its business meaning */
+.ledger{width:100%;border-collapse:collapse;background:var(--sheet);border-top:3px solid var(--ink);border-bottom:6px double var(--ink)}
+.ledger caption{text-align:left;padding-bottom:1rem;color:var(--soft);max-width:65ch}
+.ledger th,.ledger td{width:50%;text-align:left;vertical-align:top;padding:1.05rem 1.5rem;border-bottom:1px solid var(--rule);font-weight:400}
+.ledger thead th{font-weight:700;font-size:1.15rem}
+.ledger tr>:last-child{border-left:4px double var(--red)}
+.ledger tbody tr:last-child>*{border-bottom:0}
+section{padding-top:4.5rem}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:1.4rem}
+h3{font-size:1.3rem}
+.prose{max-width:66ch}
+.prose p+p{margin-top:1rem}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:1rem 3rem;padding:1.9rem 0;border-top:1px solid var(--rule)}
+.row:last-child{border-bottom:1px solid var(--rule)}
+.meta{color:var(--soft);margin-top:.45rem}
+dl{display:grid;gap:1rem;margin-top:1.1rem}
+dt{font-weight:700}
+ul{padding-left:1.15rem}
+li+li{margin-top:.35rem}
+.repo{display:inline-block;margin-top:1.1rem}
+[hidden]{display:none}
+.contact{margin-top:5rem;background:var(--ink);color:#fff;padding:3.25rem 0}
+.contact h2{margin-bottom:.8rem}
+.contact a{color:#fff;font-size:1.15rem}
+.contact :focus-visible{outline-color:#fff}
+.links{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin-top:1.2rem}
+@media(max-width:44rem){
+ .row{grid-template-columns:1fr}
+ section{padding-top:3.25rem}
+ .top{justify-content:flex-start}
+ .hero{padding-top:1.5rem}
+ .ledger th,.ledger td{padding:.85rem .8rem;font-size:.97rem;line-height:1.5}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top" aria-label="Main">
+ <a href="#about">About</a><a href="#projects">Projects</a><a href="#labs">Labs</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+</nav>
+<main>
+<header class="hero">
+ <h1>Zade Crego</h1>
+ <p class="uvp">I identify vulnerabilities, investigate threats, and translate technical findings into clear business risk.</p>
+ <p class="facts">Cybersecurity and Finance double major at Marian University, graduating August 2027. Seeking internships and entry-level roles in vulnerability management, incident response, security operations, and governance, risk, and compliance.</p>
+</header>
+
+<table class="ledger">
+ <caption>Selected findings from academic projects and labs, with the business risk each one presents.</caption>
+ <thead><tr><th scope="col">The finding</th><th scope="col">The business risk</th></tr></thead>
+ <tbody>
+ <tr><td>A professor's laptop doesn't require SMB signing on open port 445.</td><td>Grades and financial aid files could be altered in transit, and the change would look like the professor made it.</td></tr>
+ <tr><td>Two scans of the laptop report different versions of Windows.</td><td>Patch status can't be confirmed, so a clean scan report isn't evidence of a secure system.</td></tr>
+ <tr><td>A spyware app on employee phones can read text messages.</td><td>It can also read login codes, so the employees who were phished aren't protected by SMS verification.</td></tr>
+ <tr><td>A cloud user's access comes from direct, inline, and group policies.</td><td>One forgotten policy can leave someone with far more access than their job needs.</td></tr>
+ </tbody>
+</table>
+
+<section id="about">
+ <h2>About me</h2>
+ <div class="prose">
+ <p>I am a Cybersecurity and Finance double major at Marian University in Fond du Lac, Wisconsin, with a 3.75 GPA. My coursework and labs cover vulnerability assessment, log and network traffic analysis, penetration testing, cloud access review, and system hardening. My finance background helps me weigh security findings by their potential cost to an organization.</p>
+ <p>As an ROTC cadet with the Wisconsin Army National Guard, I spent two years shadowing a military intelligence captain, helping analyze information from multiple sources and briefing senior leadership. That experience shaped how I approach security work: assess the evidence, prioritize what matters, and communicate it clearly.</p>
+ <p>I am pursuing a career in cybersecurity, with interests in vulnerability management, incident response, security operations, and governance, risk, and compliance (GRC). I also compete in NCAA lacrosse and volunteer as a player development coach for Marian's ACHA hockey team.</p>
+ </div>
+</section>
+
+<section id="projects">
+ <h2>Projects</h2>
+ <p class="prose" style="margin-bottom:1.75rem">Completed as academic coursework. The organizations are fictional.</p>
+
+ <article class="row">
+  <div><h3>Aim Higher College security assessment</h3><p class="meta">Ethical Hacking, Fall 2026</p></div>
+  <div>
+   <p>A fictional college had suffered leaked health records, altered grades, and a ransomware payment. I planned a penetration test, assessed a faculty laptop from Zenmap and Nessus scans, and prepared a briefing for the board.</p>
+   <dl>
+    <div><dt>Skills</dt><dd>Nmap and Nessus analysis, MITRE ATT&amp;CK, NIST SP 800-115 and 800-37, FERPA and HIPAA, executive communication</dd></div>
+    <div><dt>Outcome</dt><dd>An engagement plan, a technical assessment with fixes sorted into "this week" and "within 30 days," and a nine-slide board briefing.</dd></div>
+    <div><dt>What I learned</dt><dd>Scan results need to be validated. The two tools disagreed on the operating system, so I recommended a credentialed rescan before treating the laptop as secure.</dd></div>
+   </dl>
+   <a class="repo" data-repo="aim-higher-security-assessment" hidden>Read the Aim Higher write-up</a>
+  </div>
+ </article>
+
+ <article class="row">
+  <div><h3>Skyline Innovations security assessment</h3><p class="meta">Future of Cybersecurity, Fall 2026</p></div>
+  <div>
+   <p>A fictional company faced three threats at once: a spyware app posing as a Google service, an AI-written phishing campaign, and misconfigured AWS infrastructure. I assessed the spyware and phishing first and showed how they combine into one larger risk.</p>
+   <dl>
+    <div><dt>Skills</dt><dd>Mobile malware analysis with MobSF reports, phishing analysis, incident containment, risk prioritization</dd></div>
+    <div><dt>Outcome</dt><dd>A threat assessment report recommending device quarantine, credential resets, and session revocation.</dd></div>
+    <div><dt>Current phase</dt><dd>Hardening an AWS environment with multifactor authentication, a least-privilege IAM role, CloudTrail logging, a CloudWatch alert, and a secured S3 bucket, then combining all three threat areas into one executive report with an integrated risk assessment and prioritized recommendations.</dd></div>
+    <div><dt>What I learned</dt><dd>Separate incidents should be assessed together. The spyware could capture the text message codes protecting accounts that had already been phished.</dd></div>
+   </dl>
+   <a class="repo" data-repo="skyline-security-assessment" hidden>Read the Skyline write-up</a>
+  </div>
+ </article>
+
+ <article class="row">
+  <div><h3>AWS IAM enumeration and access review</h3><p class="meta">Cybr hands-on lab, Future of Cybersecurity, Fall 2026</p></div>
+  <div>
+   <p>Working from a scenario in which a startup had moved to AWS without centralized identity management, I used the AWS CLI to enumerate IAM users, groups, roles, and policies and determine effective permissions.</p>
+   <dl>
+    <div><dt>Skills</dt><dd>AWS IAM, AWS CLI, access review, least privilege</dd></div>
+    <div><dt>Outcome</dt><dd>A written analysis of the risks of not reviewing IAM permissions, including permission creep, stale accounts, and privilege escalation.</dd></div>
+    <div><dt>What I learned</dt><dd>No single command shows a user's full access, which is why access reviews need a repeatable process.</dd></div>
+   </dl>
+  </div>
+ </article>
+</section>
+
+<section id="labs">
+ <h2>Labs</h2>
+ <p class="prose" style="margin-bottom:1.75rem">Hands-on exercises completed in authorized, isolated lab environments.</p>
+ <div class="row"><div><h3>Vulnerability assessment</h3><p class="meta">Nmap, Nessus</p></div><ul><li>Scanned authorized lab networks to identify hosts, open ports, running services, and potential attack surface.</li><li>Analyzed Nessus findings and prioritized remediation by potential impact.</li></ul></div>
+ <div class="row"><div><h3>Security monitoring and log analysis</h3><p class="meta">Splunk, Wireshark</p></div><ul><li>Searched and correlated security logs in Splunk to investigate suspicious activity and indicators of compromise.</li><li>Analyzed packet captures in Wireshark, including identifying FTP credentials sent in cleartext.</li></ul></div>
+ <div class="row"><div><h3>Intrusion detection and alert tuning</h3><p class="meta">Snort, pfSense</p></div><ul><li>Evaluated Snort running in passive mode, which detected attacks on a web server without blocking them, and recommended inline prevention and network segmentation.</li><li>Investigated HTTP inspection alerts, identified false positives, and documented the reasoning for suppressing them.</li></ul></div>
+ <div class="row"><div><h3>Network defense and secure remote access</h3><p class="meta">pfSense, VPN</p></div><ul><li>Configured firewall and access control rules to segment a network and restrict unauthorized access.</li><li>Configured and tested VPN connections, evaluating their encryption and authentication.</li></ul></div>
+ <div class="row"><div><h3>System hardening</h3><p class="meta">Windows, Linux</p></div><ul><li>Applied hardening techniques to reduce attack surface and improve endpoint security.</li></ul></div>
+ <div class="row"><div><h3>AWS command line fundamentals</h3><p class="meta">AWS CLI, Cybr</p></div><ul><li>Configured an AWS CLI profile and authenticated with access keys.</li><li>Ran IAM commands to retrieve user and policy details, preparing for the IAM enumeration project above.</li></ul></div>
+ <div class="row"><div><h3>Social engineering simulation</h3><p class="meta">Social-Engineer Toolkit, OSINT</p></div><ul><li>Performed reconnaissance and ran an authorized spear phishing simulation in an isolated lab to test security awareness.</li><li>Analyzed SPF, DKIM, and DMARC email controls and recommended countermeasures.</li></ul></div>
+ <div class="row"><div><h3>Web exploitation and post-exploitation</h3><p class="meta">Metasploit, Meterpreter</p></div><ul><li>Exploited a stored cross-site scripting (XSS) vulnerability in an isolated lab to gain an initial foothold.</li><li>Enumerated hosts and demonstrated lateral movement toward an internal target.</li></ul></div>
+ <div class="row"><div><h3>Password and wireless security</h3><p class="meta">John the Ripper, CeWL, Aircrack-ng</p></div><ul><li>Built custom wordlists and applied rule-based variations to test password strength.</li><li>Cracked a WPA2 passphrase from a captured handshake in an isolated lab, showing the risk of weak wireless passwords.</li></ul></div>
+ <div class="row"><div><h3>Browser fingerprinting and privacy</h3><p class="meta">Firefox, Chrome, Android</p></div><ul><li>Compared browser fingerprints across versions and devices to see which attributes can identify a user, even when cookies are blocked.</li></ul></div>
+ <a class="repo" data-repo="security-labs" hidden>View the lab summaries on GitHub</a>
+</section>
+
+<section id="skills">
+ <h2>Skills</h2>
+ <div class="row"><h3>Vulnerability management</h3><p>Nessus, Nmap, vulnerability assessment, remediation prioritization</p></div>
+ <div class="row"><h3>Detection and incident response</h3><p>Splunk, Wireshark, Snort, log analysis, alert tuning, containment planning</p></div>
+ <div class="row"><h3>Security testing</h3><p>Metasploit, Social-Engineer Toolkit, John the Ripper, CeWL, Aircrack-ng</p></div>
+ <div class="row"><h3>Risk and compliance</h3><p>Risk assessment, NIST SP 800-115, NIST SP 800-171, MITRE ATT&amp;CK, HIPAA, FERPA</p></div>
+ <div class="row"><h3>Cloud and infrastructure</h3><p>AWS IAM, AWS CLI, pfSense, VPN configuration, Windows and Linux hardening</p></div>
+ <div class="row"><h3>Professional</h3><p>Briefing senior leaders, report writing, customer communication, coaching</p></div>
+</section>
+
+<section id="experience">
+ <h2>Experience</h2>
+ <div class="row"><div><h3>Controls Application Technician</h3><p class="meta">Refined Controls<br>November 2023 to present</p></div><ul><li>Help commission building automation systems by configuring HVAC equipment programs.</li><li>Produce floor plans and system graphics that make the systems easier to use.</li></ul></div>
+ <div class="row"><div><h3>ROTC Cadet</h3><p class="meta">Wisconsin Army National Guard<br>August 2023 to June 2026</p></div><ul><li>Shadowed a military intelligence captain, helping analyze information from multiple sources to identify threats.</li><li>Researched and delivered intelligence briefings to senior leadership.</li></ul></div>
+ <div class="row"><div><h3>Sales Representative</h3><p class="meta">Grandpa Chuck's Kettle Corn<br>May 2019 to present</p></div><ul><li>Serve more than 100 customers a day, identifying what they need and recommending products.</li></ul></div>
+</section>
+</main>
+</div>
+
+<footer class="contact" id="contact">
+ <div class="wrap">
+  <h2>Contact</h2>
+  <p class="prose">I am available for internships and entry-level roles in cybersecurity. Email is the best way to reach me.</p>
+  <div class="links">
+   <a href="mailto:cregszade@icloud.com">cregszade@icloud.com</a>
+   <a data-profile hidden>GitHub profile</a>
+   <!-- LINKEDIN: put your address in the line below, then delete this line and the closing arrow line.
+   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
+   -->
+  </div>
+ </div>
+</footer>
+<script>
+// Finds your GitHub username from the site address, so the project links work without editing.
+var m = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
+if (m) {
+  var base = 'https://github.com/' + m[1];
+  document.querySelectorAll('[data-repo]').forEach(function (a) { a.href = base + '/' + a.dataset.repo; a.hidden = false; });
+  document.querySelectorAll('[data-profile]').forEach(function (a) { a.href = base; a.hidden = false; });
+}
+</script>
+</body>
+</html>
