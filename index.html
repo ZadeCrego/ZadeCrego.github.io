@@ -113,14 +113,13 @@ li+li{margin-top:.35rem}
  <article class="row">
   <div><h3>Skyline Innovations security assessment</h3><p class="meta">Future of Cybersecurity, Fall 2026</p></div>
   <div>
-   <p>A fictional company faced three threats at once: a spyware app posing as a Google service, an AI-written phishing campaign, and misconfigured AWS infrastructure. I assessed the spyware and phishing first and showed how they combine into one larger risk.</p>
+   <p>A fictional company faced three threats at once: a spyware app posing as a Google service, an AI-written phishing campaign, and misconfigured AWS infrastructure. I assessed all three, showed how they combine into one larger risk, and hardened a real AWS environment to fix the cloud problems.</p>
    <dl>
-    <div><dt>Skills</dt><dd>Mobile malware analysis with MobSF reports, phishing analysis, incident containment, risk prioritization</dd></div>
-    <div><dt>Outcome</dt><dd>A threat assessment report recommending device quarantine, credential resets, and session revocation.</dd></div>
-    <div><dt>Current phase</dt><dd>Hardening an AWS environment with multifactor authentication, a least-privilege IAM role, CloudTrail logging, a CloudWatch alert, and a secured S3 bucket, then combining all three threat areas into one executive report with an integrated risk assessment and prioritized recommendations.</dd></div>
-    <div><dt>What I learned</dt><dd>Separate incidents should be assessed together. The spyware could capture the text message codes protecting accounts that had already been phished.</dd></div>
+    <div><dt>Skills</dt><dd>AWS IAM, CloudTrail, CloudWatch and S3 security, mobile malware analysis with MobSF, phishing analysis, risk assessment with NIST CSF and ISO 27001</dd></div>
+    <div><dt>Outcome</dt><dd>An AWS environment hardened with MFA, a least-privilege role, CloudTrail logging, two tested CloudWatch alarms and an encrypted, HTTPS-only S3 bucket, plus an executive report with a risk rating table and six prioritized recommendations.</dd></div>
+    <div><dt>What I learned</dt><dd>Separate incidents should be assessed together, and detection has to be tested. The spyware could capture the codes protecting phished accounts, and my alarms were only trustworthy once I triggered them and watched them fire.</dd></div>
    </dl>
-   <a class="repo" data-repo="skyline-security-assessment" hidden>Read the Skyline write-up</a>
+   <a class="repo" data-repo="skyline-security-assessment" hidden>See the Skyline write-up and screenshots</a>
   </div>
  </article>
 
@@ -159,7 +158,7 @@ li+li{margin-top:.35rem}
  <div class="row"><h3>Detection and incident response</h3><p>Splunk, Wireshark, Snort, log analysis, alert tuning, containment planning</p></div>
  <div class="row"><h3>Security testing</h3><p>Metasploit, Social-Engineer Toolkit, John the Ripper, CeWL, Aircrack-ng</p></div>
  <div class="row"><h3>Risk and compliance</h3><p>Risk assessment, NIST SP 800-115, NIST SP 800-171, MITRE ATT&amp;CK, HIPAA, FERPA</p></div>
- <div class="row"><h3>Cloud and infrastructure</h3><p>AWS IAM, AWS CLI, pfSense, VPN configuration, Windows and Linux hardening</p></div>
+ <div class="row"><h3>Cloud and infrastructure</h3><p>AWS IAM, CloudTrail, CloudWatch, S3, AWS CLI, pfSense, VPN configuration, Windows and Linux hardening</p></div>
  <div class="row"><h3>Professional</h3><p>Briefing senior leaders, report writing, customer communication, coaching</p></div>
 </section>
 
